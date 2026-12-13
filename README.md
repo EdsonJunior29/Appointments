@@ -70,9 +70,11 @@ Foram identificadas características como:
 - Profissionais habilitados.
 - Unidades nas quais está disponível.
 
-Discutimos como possibilidade manter uma definição geral do serviço na empresa, permitindo que cada unidade configure seu preço, disponibilidade e profissionais habilitados.
+Foi estabelecido o direcionamento de que o grupo empresarial manterá um catálogo central de serviços, enquanto cada unidade terá autonomia para decidir quais serviços oferecer e configurar suas condições comerciais.
 
-Essa proposta ainda precisa ser aprofundada.
+A existência de um serviço no catálogo central não significa que todas as unidades deverão oferecê-lo.
+
+Os detalhes dessa relação estão descritos na seção **4. Catálogo de Serviços e Autonomia das Unidades**.
 
 ### 3.6. Cliente
 
@@ -84,9 +86,118 @@ Não devemos presumir que dois cadastros com o mesmo e-mail representam automati
 
 Um eventual compartilhamento ou vínculo de identidade entre empresas deverá considerar comprovação de identidade e consentimento.
 
-## 4. Agendamentos
+## 4. Catálogo de Serviços e Autonomia das Unidades
 
-### 4.1. Formas de criação
+**Status:** Direcionamento discutido.
+
+### 4.1. Catálogo central de serviços
+
+O grupo empresarial será responsável por manter um catálogo central de serviços.
+
+Esse catálogo representa os serviços que podem ser disponibilizados pelas unidades pertencentes ao grupo.
+
+A existência de um serviço no catálogo central não significa que todas as unidades sejam obrigadas a oferecê-lo.
+
+Cada unidade possui autonomia para decidir quais serviços disponibilizar, considerando sua estrutura, capacidade operacional e estratégia comercial.
+
+### 4.2. Configuração comercial por unidade
+
+Cada unidade poderá configurar individualmente as condições comerciais dos serviços que oferece.
+
+Entre as configurações previstas estão:
+
+- Preço praticado pela unidade.
+- Duração do serviço.
+- Profissionais capacitados para executá-lo.
+- Disponibilidade comercial do serviço.
+
+Uma mesma empresa pode possuir unidades com estruturas e custos operacionais diferentes. Por esse motivo, não devemos presumir que um serviço terá o mesmo preço em todas as unidades.
+
+Exemplo:
+
+Uma unidade localizada em um bairro pode praticar preços diferentes de outra unidade localizada em um shopping de alto padrão, mesmo oferecendo o mesmo serviço.
+
+O preço acordado no momento do agendamento deverá ser preservado no registro daquele compromisso, evitando alterações retroativas decorrentes de mudanças posteriores no catálogo.
+
+### 4.3. Capacidade operacional e profissionais
+
+A disponibilidade de um serviço depende da existência de profissionais capacitados para executá-lo na unidade.
+
+Direcionamentos discutidos:
+
+- Um único profissional capacitado é suficiente para manter o serviço disponível.
+- A unidade não deve oferecer um serviço para novos agendamentos quando não possuir profissionais capacitados.
+- A disponibilidade do serviço e a disponibilidade dos profissionais são conceitos distintos.
+- A saída de um profissional não implica necessariamente a suspensão do serviço, desde que exista outro profissional capacitado.
+
+### 4.4. Suspensão e descontinuação de serviços
+
+A empresa deverá ter autonomia para decidir sobre a continuidade comercial dos serviços oferecidos.
+
+Foram identificadas duas situações:
+
+**Suspensão temporária**
+
+A unidade poderá suspender temporariamente um serviço quando não possuir capacidade operacional para executá-lo ou por outros motivos internos.
+
+Características:
+
+- O serviço deixa de aceitar novos agendamentos naquela unidade.
+- A suspensão não implica sua exclusão definitiva do catálogo central.
+- A empresa poderá reativá-lo quando considerar adequado.
+
+**Descontinuação definitiva**
+
+A empresa poderá decidir que não deseja mais oferecer determinado serviço.
+
+Essa decisão pode decorrer de critérios comerciais, financeiros, operacionais ou estratégicos.
+
+Exemplo:
+
+Uma unidade pode decidir descontinuar um serviço de tranças por entender que sua oferta deixou de ser comercialmente interessante diante da concorrência de profissionais autônomos.
+
+O sistema não deverá avaliar se a decisão é comercialmente vantajosa. Essa responsabilidade pertence à empresa.
+
+### 4.5. Impactos sobre agendamentos existentes
+
+A suspensão ou descontinuação de um serviço não deverá apagar seu histórico nem cancelar automaticamente os compromissos existentes.
+
+Quando a unidade perder a capacidade de executar um serviço que possui agendamentos futuros, deverá tratar os clientes afetados.
+
+Alternativas discutidas:
+
+- Verificar a possibilidade de atendimento em outra unidade.
+- Verificar a possibilidade de deslocamento de um profissional de outra unidade até a unidade original.
+- Apresentar serviços alternativos que possam atender à necessidade do cliente.
+
+O cliente deverá ser informado sobre as alternativas e concordar com a solução proposta.
+
+**Condições importantes:**
+
+- O cliente deve ser informado sobre eventuais diferenças de preço entre unidades.
+- O valor originalmente acordado deve ser preservado como referência para o agendamento.
+- Qualquer alteração comercial deverá ser apresentada e aceita pelo cliente.
+- A empresa deverá comunicar quando um serviço deixar de ser oferecido naquela unidade.
+- O histórico do agendamento e das alterações deverá ser preservado.
+
+### 4.6. Histórico e rastreabilidade
+
+Alterações na disponibilidade comercial dos serviços deverão permitir rastreabilidade.
+
+Informações relevantes:
+
+- Serviço afetado.
+- Unidade responsável.
+- Tipo de alteração: suspensão, reativação ou descontinuação.
+- Motivo informado pela empresa, quando aplicável.
+- Responsável pela alteração.
+- Data e horário da alteração.
+
+Também deverá ser possível relacionar essas alterações aos agendamentos e clientes impactados.
+
+## 5. Agendamentos
+
+### 5.1. Formas de criação
 
 Um agendamento poderá ser solicitado por diferentes atores:
 
@@ -104,7 +215,7 @@ Um agendamento poderá ser solicitado por diferentes atores:
 
 Essas responsabilidades podem pertencer a pessoas diferentes.
 
-### 4.2. Disponibilidade
+### 5.2. Disponibilidade
 
 A disponibilidade deverá considerar:
 
@@ -117,7 +228,7 @@ A disponibilidade deverá considerar:
 
 O sistema deverá considerar a disponibilidade global do profissional para evitar conflitos entre unidades.
 
-### 4.3. Concorrência de agendamentos
+### 5.3. Concorrência de agendamentos
 
 Já discutimos o cenário em que duas pessoas tentam reservar simultaneamente o mesmo horário.
 
@@ -131,7 +242,7 @@ Direcionamentos levantados:
 
 Ainda não escolhemos o mecanismo técnico que garantirá essas condições.
 
-### 4.4. Reagendamento e substituição de profissional
+### 5.4. Reagendamento e substituição de profissional
 
 Discutimos o cenário em que um profissional não poderá realizar um atendimento previamente agendado.
 
@@ -147,13 +258,13 @@ Caso alguma das partes não concorde, ou o cliente não responda dentro do prazo
 
 O processo deverá preservar o histórico da operação, sem apagar as informações anteriores.
 
-### 4.5. Histórico
+### 5.5. Histórico
 
 As alterações realizadas em um agendamento deverão ser rastreáveis.
 
 Precisamos conseguir identificar o que aconteceu, quando aconteceu e quem realizou ou solicitou a alteração.
 
-## 5. Identidade, autenticação e autorização
+## 6. Identidade, autenticação e autorização
 
 Já discutimos a importância de separar três conceitos:
 
@@ -172,7 +283,7 @@ Também discutimos:
 
 Ainda precisamos detalhar os papéis, permissões e fluxos de identidade.
 
-## 6. Comunicação com os clientes
+## 7. Comunicação com os clientes
 
 A comunicação deverá respeitar as preferências do cliente.
 
@@ -193,7 +304,7 @@ Uma falha em um canal não deve ser interpretada automaticamente como motivo par
 
 As preferências do cliente devem prevalecer. Alterações realizadas por colaboradores precisam respeitar solicitações, justificativas e registros adequados.
 
-### 6.1. Estados de comunicação
+### 7.1. Estados de comunicação
 
 É importante distinguir:
 
@@ -207,13 +318,13 @@ As preferências do cliente devem prevalecer. Alterações realizadas por colabo
 
 A aceitação pelo provedor não significa necessariamente que o destinatário recebeu a mensagem.
 
-### 6.2. Comunicação operacional e comercial
+### 7.2. Comunicação operacional e comercial
 
 Precisamos distinguir mensagens necessárias à operação do serviço de mensagens promocionais e comerciais.
 
 Consentimento, preferências e requisitos legais deverão ser considerados.
 
-### 6.3. Templates
+### 7.3. Templates
 
 A comunicação deverá utilizar mensagens claras e adequadas ao contexto.
 
@@ -228,7 +339,7 @@ Exemplos de templates:
 
 Os templates deverão considerar o canal utilizado e a experiência de quem recebe a mensagem.
 
-## 7. Integrações externas
+## 8. Integrações externas
 
 Discutimos algumas possibilidades de integração:
 
@@ -244,7 +355,7 @@ WhatsApp e Telegram exigirão estudos específicos sobre suas APIs, modelos de a
 
 Não escolhemos fornecedores nem definimos a implementação dessas integrações.
 
-### 7.1. Agenda externa
+### 8.1. Agenda externa
 
 Como primeira possibilidade, discutimos a disponibilização de arquivos no formato `.ics`.
 
@@ -254,7 +365,7 @@ Quando houver alterações ou cancelamentos, o cliente deverá receber a informa
 
 Uma integração direta com a API do Google Calendar não foi definida como requisito inicial.
 
-## 8. Experiência e relacionamento com clientes
+## 9. Experiência e relacionamento com clientes
 
 Foram levantadas ideias para melhorar o relacionamento com as empresas que utilizam a plataforma:
 
@@ -268,7 +379,7 @@ Essas ideias são possibilidades para evolução do produto, não requisitos def
 
 A implementação deverá considerar valor comercial, necessidade real e requisitos de privacidade e LGPD.
 
-## 9. Observabilidade e capacidade
+## 10. Observabilidade e capacidade
 
 A evolução do produto deverá considerar não apenas o funcionamento das funcionalidades, mas também o comportamento operacional da plataforma.
 
@@ -287,7 +398,7 @@ Temas já identificados para estudo:
 
 As decisões de otimização deverão ser fundamentadas em observações e medições, evitando complexidade prematura.
 
-## 10. Direcionamentos já discutidos
+## 11. Direcionamentos já discutidos
 
 Os pontos abaixo representam entendimentos e direcionamentos de negócio, não decisões de implementação:
 
@@ -303,8 +414,16 @@ Os pontos abaixo representam entendimentos e direcionamentos de negócio, não d
 10. O produto deverá considerar diferentes segmentos de negócio.
 11. As funcionalidades deverão ser justificadas por necessidades reais.
 12. Tecnologias e padrões não serão adotados apenas por popularidade.
+13. O grupo empresarial manterá um catálogo central de serviços.
+14. Cada unidade terá autonomia para aderir aos serviços e configurar suas condições comerciais.
+15. Os preços dos serviços poderão variar entre unidades.
+16. A oferta de um serviço dependerá da existência de profissionais capacitados na unidade.
+17. A suspensão temporária e a descontinuação definitiva deverão ser tratadas como situações distintas.
+18. A decisão comercial de manter ou descontinuar um serviço pertence à empresa, não ao sistema.
+19. A suspensão ou descontinuação não deverá apagar o histórico nem cancelar automaticamente agendamentos existentes.
+20. Clientes afetados deverão ser comunicados e poderão receber alternativas de atendimento.
 
-## 11. Pontos que precisam de aprofundamento
+## 12. Pontos que precisam de aprofundamento
 
 Esta seção não representa uma lista de assuntos ainda não discutidos. Ela reúne temas que já possuem contexto e direcionamentos, mas precisam ser detalhados ou validados.
 
@@ -312,16 +431,19 @@ Esta seção não representa uma lista de assuntos ainda não discutidos. Ela re
 
 - Relação entre empresa, grupo empresarial e unidade.
 - Autonomia administrativa de franquias e redes.
+- Poder de decisão do grupo sobre o catálogo central e seus impactos nas unidades.
 - Regras comuns e específicas de cada segmento.
 - Definição do primeiro segmento comercial atendido.
 
 ### Serviços e profissionais
 
 - Regras de compartilhamento e configuração de serviços entre unidades.
+- Consequências da alteração ou descontinuação de um serviço no catálogo central.
 - Profissionais habilitados para cada serviço.
 - Serviços que exigem mais de um profissional.
 - Duração variável e intervalos.
 - Jornadas, pausas, feriados e exceções.
+- Regras para deslocamento de profissionais entre unidades.
 
 ### Agendamentos
 
@@ -354,7 +476,7 @@ Esta seção não representa uma lista de assuntos ainda não discutidos. Ela re
 - Cancelamentos e ausência de clientes.
 - Satisfação e retenção de empresas.
 
-## 12. Arquitetura e decisões técnicas
+## 13. Arquitetura e decisões técnicas
 
 **Nenhuma arquitetura definitiva foi escolhida até o momento.**
 
@@ -372,7 +494,7 @@ Ainda não foram definidos:
 
 Essas decisões deverão ser tomadas após o entendimento dos requisitos e a avaliação das alternativas.
 
-## 13. Método de evolução
+## 14. Método de evolução
 
 O projeto será desenvolvido de forma incremental.
 
