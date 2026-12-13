@@ -117,22 +117,43 @@ Entretanto, essa autonomia não permite contrariar uma decisão do grupo sobre a
 
 ### 4.2. Configuração comercial por unidade
 
-Cada unidade poderá configurar individualmente as condições comerciais dos serviços que oferece.
+Cada unidade poderá configurar individualmente as condições comerciais e operacionais dos serviços que oferece.
 
 Entre as configurações previstas estão:
 
 - Preço praticado pela unidade.
-- Duração do serviço.
-- Profissionais capacitados para executá-lo.
+- Duração de referência sugerida pelo grupo.
+- Duração específica configurada para cada profissional.
+- Profissionais capacitados para executar o serviço.
 - Disponibilidade comercial do serviço.
 
 Uma mesma empresa pode possuir unidades com estruturas e custos operacionais diferentes. Por esse motivo, não devemos presumir que um serviço terá o mesmo preço em todas as unidades.
 
+**Configuração de duração**
+
+O grupo poderá sugerir uma duração de referência para cada serviço no catálogo central. Essa sugestão não deverá ser aplicada automaticamente às unidades.
+
+Cada unidade poderá avaliar a sugestão e decidir se deseja adotá-la ou configurar outro tempo.
+
+Além disso, a duração poderá variar de acordo com o profissional, considerando suas características e sua forma de executar o serviço.
+
 Exemplo:
+
+O grupo sugere uma duração de 40 minutos para o serviço Corte Premium.
+
+Uma unidade poderá adotar essa sugestão como referência, mas configurar tempos diferentes para seus profissionais:
+
+- Profissional A: 40 minutos.
+- Profissional B: 50 minutos.
+- Profissional C: 60 minutos.
+
+O sistema deverá considerar a duração configurada para o profissional selecionado ao calcular a disponibilidade dos horários.
+
+**Configuração de preço**
 
 Uma unidade localizada em um bairro pode praticar preços diferentes de outra unidade localizada em um shopping de alto padrão, mesmo oferecendo o mesmo serviço.
 
-O preço acordado no momento do agendamento deverá ser preservado no registro daquele compromisso, evitando alterações retroativas decorrentes de mudanças posteriores no catálogo.
+O preço acordado no momento do agendamento deverá ser preservado no registro daquele compromisso, evitando alterações retroativas decorrentes de mudanças posteriores no catálogo ou nas configurações comerciais da unidade.
 
 ### 4.3. Capacidade operacional e profissionais
 
