@@ -1,7 +1,7 @@
 # Plataforma de Agendamentos
 
-**Versão:** 0.1  
-**Status:** Descoberta e levantamento do domínio
+Versão: 0.1  
+Status: Descoberta e levantamento do domínio
 
 ## 1. Visão do produto
 
@@ -42,6 +42,8 @@ Uma questão importante é que empresas pertencentes ao mesmo grupo podem possui
 
 Não devemos assumir que todas as unidades de um grupo compartilham necessariamente a mesma estrutura jurídica ou administrativa.
 
+Entretanto, quando existir um catálogo central de serviços administrado pelo grupo, as decisões do grupo sobre esse catálogo deverão prevalecer sobre as decisões individuais das unidades.
+
 ### 3.3. Unidade
 
 Representa um estabelecimento ou local de atendimento.
@@ -70,11 +72,11 @@ Foram identificadas características como:
 - Profissionais habilitados.
 - Unidades nas quais está disponível.
 
-Foi estabelecido o direcionamento de que o grupo empresarial manterá um catálogo central de serviços, enquanto cada unidade terá autonomia para decidir quais serviços oferecer e configurar suas condições comerciais.
+Foi estabelecido o direcionamento de que o grupo empresarial manterá um catálogo central de serviços, enquanto cada unidade terá autonomia para decidir quais serviços oferecer e configurar suas condições comerciais, respeitando as decisões do grupo.
 
 A existência de um serviço no catálogo central não significa que todas as unidades deverão oferecê-lo.
 
-Os detalhes dessa relação estão descritos na seção **4. Catálogo de Serviços e Autonomia das Unidades**.
+Os detalhes dessa relação estão descritos na seção 4. Catálogo de Serviços e Autonomia das Unidades.
 
 ### 3.6. Cliente
 
@@ -88,17 +90,30 @@ Um eventual compartilhamento ou vínculo de identidade entre empresas deverá co
 
 ## 4. Catálogo de Serviços e Autonomia das Unidades
 
-**Status:** Direcionamento discutido.
+Status: Direcionamento discutido.
 
-### 4.1. Catálogo central de serviços
+### 4.1. Catálogo central de serviços e autoridade do grupo
 
 O grupo empresarial será responsável por manter um catálogo central de serviços.
 
 Esse catálogo representa os serviços que podem ser disponibilizados pelas unidades pertencentes ao grupo.
 
+O grupo possui autoridade final sobre a permanência dos serviços nesse catálogo.
+
+Isso significa que:
+
+- O grupo pode incluir novos serviços no catálogo central.
+- O grupo pode alterar informações e diretrizes dos serviços.
+- O grupo pode decidir pela descontinuação de um serviço do catálogo.
+- As unidades não poderão continuar oferecendo um serviço que tenha sido descontinuado pelo grupo.
+
+A autonomia das unidades existe dentro dos limites estabelecidos pelo grupo.
+
 A existência de um serviço no catálogo central não significa que todas as unidades sejam obrigadas a oferecê-lo.
 
 Cada unidade possui autonomia para decidir quais serviços disponibilizar, considerando sua estrutura, capacidade operacional e estratégia comercial.
+
+Entretanto, essa autonomia não permite contrariar uma decisão do grupo sobre a permanência de determinado serviço no catálogo central.
 
 ### 4.2. Configuração comercial por unidade
 
@@ -132,11 +147,11 @@ Direcionamentos discutidos:
 
 ### 4.4. Suspensão e descontinuação de serviços
 
-A empresa deverá ter autonomia para decidir sobre a continuidade comercial dos serviços oferecidos.
+A decisão sobre a continuidade comercial dos serviços pode partir da unidade ou do grupo, respeitando a autoridade do grupo sobre o catálogo central.
 
-Foram identificadas duas situações:
+Foram identificadas situações distintas:
 
-**Suspensão temporária**
+**Suspensão temporária pela unidade**
 
 A unidade poderá suspender temporariamente um serviço quando não possuir capacidade operacional para executá-lo ou por outros motivos internos.
 
@@ -144,11 +159,11 @@ Características:
 
 - O serviço deixa de aceitar novos agendamentos naquela unidade.
 - A suspensão não implica sua exclusão definitiva do catálogo central.
-- A empresa poderá reativá-lo quando considerar adequado.
+- A unidade poderá reativá-lo quando considerar adequado, desde que o serviço permaneça disponível no catálogo central e as condições necessárias sejam atendidas.
 
-**Descontinuação definitiva**
+**Descontinuação pela unidade**
 
-A empresa poderá decidir que não deseja mais oferecer determinado serviço.
+A unidade poderá decidir que não deseja mais oferecer determinado serviço em sua operação.
 
 Essa decisão pode decorrer de critérios comerciais, financeiros, operacionais ou estratégicos.
 
@@ -156,13 +171,23 @@ Exemplo:
 
 Uma unidade pode decidir descontinuar um serviço de tranças por entender que sua oferta deixou de ser comercialmente interessante diante da concorrência de profissionais autônomos.
 
-O sistema não deverá avaliar se a decisão é comercialmente vantajosa. Essa responsabilidade pertence à empresa.
+Essa decisão afeta a oferta do serviço naquela unidade, mas não determina sua remoção do catálogo central.
+
+**Descontinuação pelo grupo**
+
+O grupo poderá decidir pela descontinuação de um serviço no catálogo central.
+
+Nesse cenário, a decisão deverá ser respeitada por todas as unidades vinculadas ao catálogo, mesmo que alguma delas ainda tenha interesse em oferecer o serviço.
+
+O sistema não deverá avaliar se uma decisão comercial é vantajosa. Essa responsabilidade pertence à empresa ou ao grupo, conforme o nível da decisão.
 
 ### 4.5. Impactos sobre agendamentos existentes
 
 A suspensão ou descontinuação de um serviço não deverá apagar seu histórico nem cancelar automaticamente os compromissos existentes.
 
-Quando a unidade perder a capacidade de executar um serviço que possui agendamentos futuros, deverá tratar os clientes afetados.
+Quando uma unidade perder a capacidade de executar um serviço que possui agendamentos futuros, deverá tratar os clientes afetados.
+
+O mesmo cuidado deverá existir quando uma decisão do grupo tornar indisponível um serviço que já possui agendamentos futuros nas unidades.
 
 Alternativas discutidas:
 
@@ -172,7 +197,7 @@ Alternativas discutidas:
 
 O cliente deverá ser informado sobre as alternativas e concordar com a solução proposta.
 
-**Condições importantes:**
+Condições importantes:
 
 - O cliente deve ser informado sobre eventuais diferenças de preço entre unidades.
 - O valor originalmente acordado deve ser preservado como referência para o agendamento.
@@ -187,8 +212,9 @@ Alterações na disponibilidade comercial dos serviços deverão permitir rastre
 Informações relevantes:
 
 - Serviço afetado.
-- Unidade responsável.
+- Unidade ou grupo responsável.
 - Tipo de alteração: suspensão, reativação ou descontinuação.
+- Nível da decisão: unidade ou grupo.
 - Motivo informado pela empresa, quando aplicável.
 - Responsável pela alteração.
 - Data e horário da alteração.
@@ -268,9 +294,9 @@ Precisamos conseguir identificar o que aconteceu, quando aconteceu e quem realiz
 
 Já discutimos a importância de separar três conceitos:
 
-- **Identidade:** quem é o usuário.
-- **Papel:** qual função ele exerce no negócio.
-- **Permissão e escopo:** quais operações pode executar e sobre quais recursos.
+- Identidade: quem é o usuário.
+- Papel: qual função ele exerce no negócio.
+- Permissão e escopo: quais operações pode executar e sobre quais recursos.
 
 Exemplo: um gerente poderá visualizar os agendamentos da unidade sob sua responsabilidade, sem necessariamente possuir acesso aos dados de todas as unidades da empresa.
 
@@ -415,13 +441,14 @@ Os pontos abaixo representam entendimentos e direcionamentos de negócio, não d
 11. As funcionalidades deverão ser justificadas por necessidades reais.
 12. Tecnologias e padrões não serão adotados apenas por popularidade.
 13. O grupo empresarial manterá um catálogo central de serviços.
-14. Cada unidade terá autonomia para aderir aos serviços e configurar suas condições comerciais.
-15. Os preços dos serviços poderão variar entre unidades.
-16. A oferta de um serviço dependerá da existência de profissionais capacitados na unidade.
-17. A suspensão temporária e a descontinuação definitiva deverão ser tratadas como situações distintas.
-18. A decisão comercial de manter ou descontinuar um serviço pertence à empresa, não ao sistema.
-19. A suspensão ou descontinuação não deverá apagar o histórico nem cancelar automaticamente agendamentos existentes.
-20. Clientes afetados deverão ser comunicados e poderão receber alternativas de atendimento.
+14. O grupo possui autoridade final sobre a permanência dos serviços no catálogo central.
+15. As unidades terão autonomia para aderir aos serviços e configurar suas condições comerciais, respeitando as decisões do grupo.
+16. Os preços dos serviços poderão variar entre unidades.
+17. A oferta de um serviço dependerá da existência de profissionais capacitados na unidade.
+18. A suspensão temporária e a descontinuação definitiva deverão ser tratadas como situações distintas.
+19. A decisão comercial de manter ou descontinuar um serviço pertence à empresa ou ao grupo, conforme o nível de decisão.
+20. A suspensão ou descontinuação não deverá apagar o histórico nem cancelar automaticamente agendamentos existentes.
+21. Clientes afetados deverão ser comunicados e poderão receber alternativas de atendimento.
 
 ## 12. Pontos que precisam de aprofundamento
 
@@ -431,14 +458,13 @@ Esta seção não representa uma lista de assuntos ainda não discutidos. Ela re
 
 - Relação entre empresa, grupo empresarial e unidade.
 - Autonomia administrativa de franquias e redes.
-- Poder de decisão do grupo sobre o catálogo central e seus impactos nas unidades.
 - Regras comuns e específicas de cada segmento.
 - Definição do primeiro segmento comercial atendido.
 
 ### Serviços e profissionais
 
 - Regras de compartilhamento e configuração de serviços entre unidades.
-- Consequências da alteração ou descontinuação de um serviço no catálogo central.
+- Impactos operacionais de alterações no catálogo central.
 - Profissionais habilitados para cada serviço.
 - Serviços que exigem mais de um profissional.
 - Duração variável e intervalos.
@@ -478,7 +504,7 @@ Esta seção não representa uma lista de assuntos ainda não discutidos. Ela re
 
 ## 13. Arquitetura e decisões técnicas
 
-**Nenhuma arquitetura definitiva foi escolhida até o momento.**
+Nenhuma arquitetura definitiva foi escolhida até o momento.
 
 Ainda não foram definidos:
 
