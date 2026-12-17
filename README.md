@@ -525,21 +525,106 @@ Esta seção não representa uma lista de assuntos ainda não discutidos. Ela re
 
 ## 13. Arquitetura e decisões técnicas
 
-Nenhuma arquitetura definitiva foi escolhida até o momento.
+### 13.1. Direção arquitetural inicial
 
-Ainda não foram definidos:
+A direção inicial é desenvolver a plataforma como um **monólito modular**, utilizando conceitos de Domain-Driven Design (DDD) para orientar a modelagem do domínio e Arquitetura Hexagonal para organizar as dependências entre as camadas.
 
-- Estilo arquitetural.
-- Organização de módulos.
-- Estratégia de multi-tenancy.
-- Banco de dados.
-- Estratégia de persistência.
-- Mensageria.
-- Cache.
-- Infraestrutura de implantação.
-- Estratégia de escalabilidade.
+A proposta é iniciar com uma estrutura simples, permitindo evolução conforme as necessidades reais da aplicação.
 
-Essas decisões deverão ser tomadas após o entendimento dos requisitos e a avaliação das alternativas.
+O objetivo é manter as responsabilidades bem definidas, reduzir acoplamentos desnecessários e preservar a independência das regras de negócio em relação às tecnologias de infraestrutura.
+
+### 13.2. Organização inicial dos projetos
+
+A estrutura inicial será dividida em quatro projetos:
+
+- **API:** responsável pela comunicação externa, recebimento das requisições HTTP, autenticação, autorização e apresentação das respostas.
+- **Application:** responsável pela orquestração dos casos de uso, coordenação de comandos e consultas e controle do fluxo das operações.
+- **Domain:** responsável pelo modelo de negócio, incluindo entidades, objetos de valor, comportamentos, regras e invariantes.
+- **DataAccess:** responsável pelo acesso aos dados, persistência, mapeamentos do Entity Framework Core e implementação dos contratos necessários à Application.
+
+Essa divisão representa uma organização inicial das responsabilidades. A estrutura dos módulos de negócio ainda será definida durante a modelagem.
+
+### 13.3. Direção das dependências
+
+As dependências deverão respeitar a independência do domínio e a separação entre regras de negócio e infraestrutura.
+
+Direcionamentos discutidos:
+
+- A API deverá encaminhar as operações para a Application, sem acessar diretamente o DataAccess para executar consultas ou persistências.
+- A Application deverá conhecer os contratos necessários às operações, sem depender das implementações concretas de persistência.
+- O DataAccess será responsável por implementar os contratos de acesso aos dados.
+- O Domain não deverá depender da API, do Entity Framework Core ou do banco de dados.
+- As regras de negócio deverão permanecer independentes dos detalhes técnicos de infraestrutura.
+
+A composição das dependências concretas será responsabilidade da configuração da aplicação.
+
+### 13.4. Responsabilidades nas operações
+
+Em operações como o cancelamento de um agendamento, as responsabilidades deverão ser separadas:
+
+1. A API recebe a solicitação.
+2. A Application coordena o caso de uso.
+3. O Domain avalia as regras de negócio e realiza a transição de estado permitida.
+4. A Application solicita a persistência por meio do contrato definido.
+5. O DataAccess executa a operação no banco de dados.
+6. A Application coordena o resultado e a API apresenta a resposta adequada.
+
+Uma alteração realizada em memória não significa que a operação foi persistida com sucesso.
+
+A confirmação de uma operação dependerá do resultado da persistência. Falhas durante a gravação deverão ser tratadas sem informar ao usuário que a operação foi concluída.
+
+### 13.5. Consultas e comandos
+
+As consultas e os comandos deverão passar pela Application.
+
+O Domain não será utilizado como uma camada genérica de consultas. Seu papel principal será representar e proteger as regras de negócio.
+
+A Application coordenará a obtenção dos dados necessários, enquanto o DataAccess executará as operações de leitura e escrita.
+
+A adoção de CQRS poderá ser avaliada futuramente, caso exista uma necessidade concreta de separar os modelos ou fluxos de leitura e escrita.
+
+Essa adoção não será considerada um requisito inicial.
+
+### 13.6. Persistência e banco de dados
+
+A direção técnica inicial considera:
+
+- Entity Framework Core como tecnologia de persistência.
+- Estratégia Code First para evolução do modelo e do esquema do banco.
+- Fluent API e ModelBuilder para configuração dos mapeamentos.
+- PostgreSQL como candidato inicial a banco de dados relacional.
+
+Os detalhes de implementação deverão respeitar a separação entre domínio e infraestrutura.
+
+As classes do domínio não deverão depender de configurações específicas do Entity Framework Core.
+
+### 13.7. Evolução arquitetural e observabilidade
+
+A arquitetura deverá evoluir conforme as necessidades reais da aplicação.
+
+A observabilidade será utilizada para identificar gargalos, avaliar o comportamento das operações e orientar decisões de melhoria.
+
+A adoção de novas tecnologias ou padrões deverá considerar:
+
+- O problema que se pretende resolver.
+- O benefício esperado.
+- A complexidade introduzida.
+- O custo operacional e de manutenção.
+- A capacidade da equipe de sustentar a solução.
+
+Tecnologias como cache, mecanismos especializados de busca e padrões como CQRS poderão ser avaliados quando houver justificativa concreta.
+
+A evolução não deverá ocorrer apenas por popularidade de tecnologias ou antecipação de necessidades hipotéticas.
+
+### 13.8. Critérios para decisões técnicas
+
+As decisões arquiteturais deverão respeitar três princípios:
+
+1. **Necessidade antes da tecnologia:** primeiro identificar o problema, depois avaliar as soluções.
+2. **Simplicidade antes da complexidade:** se uma solução mais simples atender à necessidade, sua utilização deverá ser considerada.
+3. **Evolução baseada em evidências:** mudanças arquiteturais deverão ser orientadas por necessidades observadas, medições e avaliação de resultados.
+
+As direções descritas nesta seção serão validadas durante a modelagem e implementação da plataforma.
 
 ## 14. Método de evolução
 
